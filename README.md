@@ -25,7 +25,7 @@ It detects **intent from natural language**, applies context-based responses, an
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/intellichat.git
+   git clone https://github.com/your-username/intellichat---Adaptive-Conversation-Bot.git
    cd intellichat
 
 
